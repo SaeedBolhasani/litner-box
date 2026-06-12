@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "cUKkSe5zoJs=",
+  "success": true,
+  "projectFilePath": "/home/saeed/litner-box/LitnerBox.Infrastructure/LitnerBox.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "/home/saeed/.nuget/packages/dapper/2.1.66/dapper.2.1.66.nupkg.sha512",
+    "/home/saeed/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/home/saeed/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/home/saeed/.nuget/packages/npgsql/8.0.6/npgsql.8.0.6.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="LitnerBox.Api/LitnerBox.Api.csproj" />
+  <Project Path="LitnerBox.Core/LitnerBox.Core.csproj" />
+  <Project Path="LitnerBox.Infrastructure/LitnerBox.Infrastructure.csproj" />
+  <Project Path="LitnerBox.Tests/LitnerBox.Tests.csproj" />
+  <Project Path="LitnerBox.Web/LitnerBox.Web.csproj" />
+</Solution>
